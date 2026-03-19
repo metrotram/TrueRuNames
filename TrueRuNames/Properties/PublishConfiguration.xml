@@ -1,0 +1,69 @@
+﻿<Publish>
+	<!--Id must be set in order to update existed mod. it is not required for publishing mod for the first time-->
+	<ModId Value="137806" />
+	<!--Name of the mod to display to players-->
+	<DisplayName Value="Родные названия | TrueRuNames" />
+	<!--Short description of the mod-->
+	<ShortDescription Value="Более 5000 реальных названий городов, улиц и имен на русском языке." />
+	<!--Long description of the mod. Single line or multi line. Supports minimal markdown subset-->
+	<!--LongDescription Value="This is a long description" /-->
+	<LongDescription>
+		<LongDescription>
+			# Родные названия | TrueRuNames — Масштабное расширение русских названий
+
+			Мод заменяет автоматические названия в игре не аутентичные Российские.
+			Изменяются названия дорог, районов, городов, а также имена и фамилии горожан.
+
+			### Что конкретно изменилось:
+
+			* **🏙 Города:** Лимит расширен с 500 до **1149** позиций. Включены абсолютно все города России.
+			* **🏡 Районы:** Теперь **1100** названий (вместо 1000). Добавлены реальные районы Москвы и других городов РФ, рабочие поселки, жилмассивы и микрорайоны.
+			* **🛣 Улицы и проспекты:** Грандиозное расширение — со 110 до **2000** названий! В основе — реальная топонимика Волгограда (улицы, бульвары, проспекты).
+			* **🛤 Переулки и проезды:** Список вырос со 100 до **300** позиций.
+			* **🌉 Мосты и Дамбы:** По **109** аутентичных названий для каждой категории (мосты СПб и РФ).
+			* **👨‍👩‍👧 Имена и фамилии:** Использованы самые популярные и современные списки имен и фамилий жителей России, Беларуси и Украины.
+			* **🐕 Питомцы:** Добавлены классические Шарики, Бобики и Барбосы (оригинальные клички также сохранены).
+
+
+			---
+
+			### ⚠️ Важно
+			**Мод работает со старыми сохранениями:** жители получат аутентичные имена, улицы и районы будут переименованы.
+
+			Для работы мода **необходимо** установить:
+			* **[I18n Everywhere](https://mods.paradoxplaza.com/mods/75426/Windows)**
+			Без него мод работает неккоректно.
+
+			---
+
+			### ☕️ Поддержать автора
+			Если вам нравится, как теперь выглядит ваш город с этим модом, вы можете поддержать мою работу:
+			* **Донат:** https://pay.cloudtips.ru/p/d3bcb646
+
+		</LongDescription>
+	</LongDescription>
+	<!--Thumbnail-->
+	<Thumbnail Value="Properties/Thumbnail.png" />
+	<!--Screenshot, can be set multiple times-->
+	<Screenshot Value="" />
+	<!--Tag, can be set multiple times-->
+	<Tag Value="" />
+	<!--Link to the forum post where the mod can be discussed-->
+	<ForumLink Value="" />
+	<!--Version of the mod-->
+	<ModVersion Value="2.0.1" />
+	<!--Recommended version of the base game to use the mod-->
+	<GameVersion Value="1.0.*" />
+	<!--Dependency for the mod, can be set multiple times-->
+	<Dependency Id="75426" />
+	<!--Required DLC, can be set multiple times. Supported values are "Landmark Buildings", "San Fransisco Set", "Beach Properties", "Urban Promenades", "Modern Architecture"-->
+	<RequiredDLC Value="" />
+	<!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
+	<ChangeLog Value="Исправлена ошибка с отсутствующими файлами мода. Теперь названия отображаются корректно." />
+	<!--<ChangeLog>
+	</ChangeLog>-->
+	<!--External link, can be set multiple times. supported types are "discord", "github", "youtube", "twitch", "x", "paypal", "patreon", "buymeacoffee", "kofi", "crowdin", "gitlab", "gofundme"-->
+	<ExternalLink Type="" Url="" />
+	<!--Supported values Public, Private, Unlisted-->
+	<AccessLevel Value="Public" />
+</Publish>
